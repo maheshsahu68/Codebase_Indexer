@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+requests
+groq
+ollama
+qdrant-client
+python-dotenv
+beautifulsoup4
+tree-sitter
+tree-sitter-javascript
+httpx
